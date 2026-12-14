@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+TestResults/
+
+# Generated machine learning models
+TrainedModels/
+session.zip
+
+# Archives
+*.zip
+
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+
+# Operating system files
+Thumbs.db
+.DS_Store
