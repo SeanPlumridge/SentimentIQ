@@ -39,6 +39,8 @@ The December 14 demonstration displayed the following baseline results:
 
 These values describe the captured run. Earlier development builds produced different dataset counts and metrics; a fresh baseline depends on the dataset and training configuration used. The screenshot documents the displayed results, rather than an independently reproduced benchmark of every repository revision.
 
+Following the December 14 demonstration, two malformed review records were corrected. The current dataset contains 2,979 valid, unique labelled reviews, comprising 1,488 positive and 1,491 negative examples. The performance metrics above describe the earlier demonstration and may differ when training against the corrected dataset.
+
 ## Machine learning workflow
 
 SentimentIQ uses **supervised binary classification with L-BFGS logistic regression**. Logistic regression is appropriate for the positive/negative target, and this ML.NET trainer supports continued training from existing parameters.
